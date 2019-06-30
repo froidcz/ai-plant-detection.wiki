@@ -10,9 +10,9 @@ Takže jak by měl takový ideální pitch deck vypadat? Do 10 až 13 slajdů mu
 
 1. Vize
 1. Problém
-* Jaký je problém a jak velký?
-* Jak víte, že to je problém? Máte důkaz?
-* Pro koho tento problém řešíte? Odpovědí na definovaný problém je vaše řešení.
+1. * Jaký je problém a jak velký?
+1. * Jak víte, že to je problém? Máte důkaz?
+1. * Pro koho tento problém řešíte? Odpovědí na definovaný problém je vaše řešení.
 1. Řešení
 * Jaká jsou existující řešení, která lidé dnes používají? A proč jim nevyhovují?
 * Jaké je vaše řešení? Jakou hodnotu přinese zákazníkům?
