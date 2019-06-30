@@ -5,6 +5,12 @@
 
 – pro koho to děláte
 
+Každý zakladatel musí být schopný vysvětlit, proč to, co dělá, dává jiným smysl, a proč to bude chtít někdo koupit
+co je hlavní idea a co tě odlišuje od ostatních
+
+Během 30 sekund musíš být schopný jasně, chytlavě, jednoduše a zajímavě předat svou myšlenku. 
+
+
 ## Pitch Deck
 Takže jak by měl takový ideální pitch deck vypadat? Do 10 až 13 slajdů musíte vměstnat to nejdůležitější z vašeho byznysu při použití co nejméně slov tak, aby to pochopilo i osmileté dítě. Váš pitch deck musí říct váš příběh a vizuálně ilustrovat, proč právě vám má investor napsat šek. To znamená co nejvíce grafů, obrázků, porovnání a čísel, která ukáží, jak je váš byznys na trhu nepostradatelný a jakou potenciální hodnotu má.
 
