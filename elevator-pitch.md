@@ -5,10 +5,76 @@
 
 – pro koho to děláte
 
+jsem Mu z projektu
+chci se zeptat
+
+problem ze ze bio potraviny jsou drahe
+
+co znamena nez bio kedlubna vytoste
+
+tento stav chceme zmenit
+
+jak to udelame, ukazeme v prezentaci
+
+vubc neukazat ze delame stroj
+
+mit v ruce zeleninu
+
+komu to muzu dat aby jsme ty penize neprosutrovali
+ - nehrozi riziko, ze je prosutruju,
+partner kde je neprosustruje
+nehrozi pruser
+- mam zkusenosti z podnikani (obrat mil, konzultant
+zalozil jsem firmu, investoval penize
+
+vlastni prostredky - nakup HW, a
+penize je potreba na certifikaci, pravniky, konzultace
+
+co budeme delat pokud ty penize neziskame
+ - budeme pokracovat dal. nenastartujeme to tak rychle
+odpovedi jasne , strucne
+
+slidy za - pro mozne otazky - 
+
+netlacit moc technicke detaily
+
+jsme s greenlightu, ze do toho mame jit uz ted
+
+
+
+
+
+
+
+
+delame tohle, jsme v tom jedinecni a 
+melo by to byt o businesu
+otazky
+kdy jste si koupili bio kedlubnu,
+vite jak to vznika
+je to drahe
+vite ze 60 procent bio potravin se vuveze z CR, proc?
+
+
+
 Každý zakladatel musí být schopný vysvětlit, proč to, co dělá, dává jiným smysl, a proč to bude chtít někdo koupit
 co je hlavní idea a co tě odlišuje od ostatních
 
 Během 30 sekund musíš být schopný jasně, chytlavě, jednoduše a zajímavě předat svou myšlenku. 
+
+behem 10 miut prezentace jit podle struktury prezentace
+
+co delame
+jake problemy resi
+
+proc je ta unikatnost, proc ne jina firma.. zajimave ale ne, nidko to nedela..
+
+IT a zemedelstvi - unikatni vyhoda, proto jsme to dali dohromady
+
+
+
+Kalkulace na konci pripravene - 
+
 
 
 ## Pitch Deck
