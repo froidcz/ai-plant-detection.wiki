@@ -1,29 +1,23 @@
 ## Elevator Pitch
 – ujasnit si co děláte
-
 – uvědomit si, proč to děláte
-
 – pro koho to děláte
 
 jsem Mu z projektu
 chci se zeptat
-
 problem ze ze bio potraviny jsou drahe
-
 co znamena nez bio kedlubna vytoste
-
 tento stav chceme zmenit
-
 jak to udelame, ukazeme v prezentaci
-
 vubc neukazat ze delame stroj
-
 mit v ruce zeleninu
+
 
 komu to muzu dat aby jsme ty penize neprosutrovali
  - nehrozi riziko, ze je prosutruju,
 partner kde je neprosustruje
 nehrozi pruser
+
 - mam zkusenosti z podnikani (obrat mil, konzultant
 zalozil jsem firmu, investoval penize
 
