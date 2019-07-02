@@ -9,18 +9,18 @@ Nebo se mi podařilo přesvědčit Švýcarskou IT firmu a vybudovat její pobo�
 
 Někdy koncem minulého roku jsme s tchánem na oslavě narozenin řešili takový technický problém a mi to najednou v hlavě nějak seplo, začalo mi to dávat smysl a viděl jsem v tom velký potenciál. Je prostě úžasné se pro něco nadchnout! Alkohol v tom určitě nehrál žádnou roli ;) 
 
-Když jsem konzultoval naši vizi na konci dubna v Centru podpory inovací, tak mi řekli, že i když je málo času, že ať zkusíme startup voucher, že ten projekt má velkou šanci. O dva týdny později ve středu se objevil nový zápis o naší společnosti v obchodním rejstříku a ve čtvrtek jsme poslali přihlášku. A teď stojíme tady před vámi s otázkou:
+Když jsem konzultoval naši vizi na konci dubna v Centru podpory inovací, tak mi řekli, že i když je málo času, že ať zkusíme startup voucher, že ten projekt má velkou šanci. O dva týdny později ve středu se objevil nový zápis o naší společnosti v obchodním rejstříku, rychle jsme si založili účet u banky a ve čtvrtek jsme poslali přihlášku. A teď stojíme tady před vámi s řečnickou otázkou:
 
 Víte, že 60% bio potravin vypěstovaných u nás se vyváží do zahraničí? Proč asi? Prostě je hrozně drahá.
 A přitom každý z nás by raději kupoval zdravější, chutnější a chemicky neošetřené potraviny od lokálních farmářů.
 
-A my to chceme změnit.
+A to my chceme změnit.
 
-Naší vízí je dostat na trh více bio zeleniny za nižší cenu tím, že umožníme ekofarmám pěstovat zeleninu ve větším množství a s nižšími náklady.
+Naší vízí je umožnit ekofarmám pěstovat zeleninu ve větším množství, zefektivnit náklady a tím pádem snížit koncovou cenu pro spotřebitele.
 
 Tím nastartujeme větší poptávku a doženeme ostatní státy EU i ve spotřebě a zároveň uděláme i něco dobrého pro naši zem (doslova), protože se bude pěstovat více zeleniny bez použití chemie a tím ochráníme půdu a spodní vody.
 
-To jak to vlastně uděláme a jaké velké změny nás čekají v zemědělství, tak o tom bude naše následující prezentace.
+To, jak to vlastně uděláme a jaké velké změny nás čekají v zemědělství, tak o tom bude naše následující prezentace.
 Děkuji.
 
 ----------
