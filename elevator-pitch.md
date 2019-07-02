@@ -3,13 +3,18 @@ Dobrý den, já se jmenuji MU a to je můj společník JU a spolu vlastníme fir
 Rád bych se s vámi podělil o svoji životní zkušenost.
 Pokud se pro něco opravdu nadchnete, tak uspějete.
 
+Pár příkladů:
 Potřeboval jsem rychle získat vízum do SA, a že prý nemám šanci, že to trvá tak půl roku, no já ho získal do týdne a myslím, že si mne tam ještě pořád pamatují.
-Poté jsem si udělal internetové stránky a díky tomu si mne najala izraelská firma na IT projekt pro jejich centrální banku, zrovna v době, kdy probíhaly raketové útoky. 
-Nebo se mi podařilo přesvědčit Švýcarskou IT firmu a vybudovat její pobočku tady v Ostravě. Poslal jsem email CEO, po pár emailech jsem se sešli ve Vidni a pak jsem si udělal výlet do Zurichu a dohodli jsme se.
 
+Vyhrál jsem spolu s izraelským partnerem zakázku na IT projekt pro Izraelskou centrální banku.
+
+Podařilo se mi přesvědčit švýcarskou IT firmu a vybudovat její pobočku tady v Ostravě. Poslal jsem email CEO, po pár emailech jsem se sešli ve Vidni a pak jsem si udělal výlet do Zurichu a dohodli jsme se.
+
+(
 Někdy koncem minulého roku jsme s tchánem na oslavě narozenin řešili takový technický problém a mi to najednou v hlavě nějak seplo, začalo mi to dávat smysl a viděl jsem v tom velký potenciál. Je prostě úžasné se pro něco nadchnout! Alkohol v tom určitě nehrál žádnou roli ;) 
+)
 
-Když jsem konzultoval naši vizi na konci dubna v Centru podpory inovací, tak mi řekli, že i když je málo času, že ať zkusíme startup voucher, že ten projekt má velkou šanci. O dva týdny později ve středu se objevil nový zápis o naší společnosti v obchodním rejstříku, rychle jsme si založili účet u banky a ve čtvrtek jsme poslali přihlášku. A teď stojíme tady před vámi s řečnickou otázkou:
+Když jsem konzultoval naši vizi na konci dubna v Centru podpory inovací, tak mi řekli, že i když je málo času, že ať zkusíme startup voucher, že ten projekt má velkou šanci. (O dva týdny později ve středu se objevil nový zápis o naší společnosti v obchodním rejstříku, rychle jsme si založili účet u banky a ve čtvrtek jsme poslali přihlášku.) A teď stojíme tady před vámi s řečnickou otázkou:
 
 Víte, že 60% bio potravin vypěstovaných u nás se vyváží do zahraničí? Proč asi? Prostě je hrozně drahá.
 A přitom každý z nás by raději kupoval zdravější, chutnější a chemicky neošetřené potraviny od lokálních farmářů.
