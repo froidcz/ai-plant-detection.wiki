@@ -7,16 +7,23 @@ Představení:
 Dobrý den, jmenuji se MU a společně s JU máme rodinnou firmu, kterou jsme nazvali U
 Určitě každý z vás chce žít zdravě a mít zdravé potraviny na svém jídelníčku
 Zdravé potraviny jako např. Bio zeleninu, která je vypěstována šetrně vůči přírodě, neobsahuje žádné chemikálie a má výbornou chuť.
-Proč ale nekupujeme více bio potravin?
-Jsou totiž velmi drahé resp. 
+
 
 Víte že 60% bio potravin vypěstovaných u nás se vyváží do zahraničí?
+
+Proč ale nekupujeme více bio potravin?
+Jsou totiž velmi drahé resp. 
 
 zelenina pěstována konvenčním způsobem je levnější díky: pěstování na větší výměře, díky vyšší mechanizaci a používáním chemických postřiků a hnojiv. 
 
 
 co znamena nez bio kedlubna vytoste
-tento stav chceme zmenit
+
+No a my tento stav chceme zmenit (proč)
+
+Jak dosáhnout výhod konvečního zemědělství v rámci ekologického pěstování? 
+
+Jak? To se dozvíte v naší následující prezentaci
 
 
 
