@@ -3,14 +3,33 @@
 – uvědomit si, proč to děláte
 – pro koho to děláte
 
-jsem Mu z projektu
-chci se zeptat
-problem ze ze bio potraviny jsou drahe
+Představení:
+Dobrý den, jmenuji se MU a společně s JU máme rodinnou firmu, kterou jsme nazvali U
+Určitě každý z vás chce žít zdravě a mít zdravé potraviny na svém jídelníčku
+Zdravé potraviny jako např. Bio zeleninu, která je vypěstována šetrně vůči přírodě, neobsahuje žádné chemikálie a má výbornou chuť.
+Proč ale nekupujeme více bio potravin?
+Jsou totiž velmi drahé resp. 
+
+Víte že 60% bio potravin vypěstovaných u nás se vyváží do zahraničí?
+
+zelenina pěstována konvenčním způsobem je levnější díky: pěstování na větší výměře, díky vyšší mechanizaci a používáním chemických postřiků a hnojiv. 
+
+
 co znamena nez bio kedlubna vytoste
 tento stav chceme zmenit
+
+
+
 jak to udelame, ukazeme v prezentaci
 vubc neukazat ze delame stroj
 mit v ruce zeleninu
+
+
+
+tim ze bude mozne dostat vice bio zeleniny na ceský trh za lepsi cenu, vzroste poptávka a tím pádem uděláme i něco dobrého pro naši zem (doslova), bude se používat méně chemie
+
+
+
 
 
 komu to muzu dat aby jsme ty penize neprosutrovali
