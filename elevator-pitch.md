@@ -1,39 +1,41 @@
-## Elevator Pitch
-– ujasnit si co děláte
-– uvědomit si, proč to děláte
-– pro koho to děláte
+(mit v ruce zeleninu)
+Dobrý den, já se jmenuji MU a to je můj společník JU a spolu vlastníme firmu s názvem Ullmanna, to aby každý věděl čí je to firma.
+Rád bych se s vámi podělil o svoji životní zkušenost.
+Pokud se pro něco opravdu nadchnete, tak uspějete.
 
-Představení:
-Dobrý den, jmenuji se MU a společně s JU máme rodinnou firmu, kterou jsme nazvali U
-Určitě každý z vás chce žít zdravě a mít zdravé potraviny na svém jídelníčku
-Zdravé potraviny jako např. Bio zeleninu, která je vypěstována šetrně vůči přírodě, neobsahuje žádné chemikálie a má výbornou chuť.
+Potřeboval jsem rychle získat vízum do SA, a že prý nemám šanci, že to trvá tak půl roku, no já ho získal do týdne a myslím, že si mne tam ještě pořád pamatují.
+Poté jsem si udělal internetové stránky a díky tomu si mne najala izraelská firma na IT projekt pro jejich centrální banku, zrovna v době, kdy probíhaly raketové útoky. 
+Nebo se mi podařilo přesvědčit Švýcarskou IT firmu a vybudovat její pobočku tady v Ostravě. Poslal jsem email CEO, po pár emailech jsem se sešli ve Vidni a pak jsem si udělal výlet do Zurichu a dohodli jsme se.
+
+Někdy koncem minulého roku jsme s tchánem na oslavě narozenin řešili takový technický problém a mi to najednou v hlavě nějak seplo, začalo mi to dávat smysl a viděl jsem v tom velký potenciál. Je prostě úžasné se pro něco nadchnout! Alkohol v tom určitě nehrál žádnou roli ;) 
+
+Když jsem konzultoval naši vizi na konci dubna v Centru podpory inovací, tak mi řekli, že i když je málo času, že ať zkusíme startup voucher, že ten projekt má velkou šanci. O dva týdny později ve středu se objevil nový zápis o naší společnosti v obchodním rejstříku a ve čtvrtek jsme poslali přihlášku. A teď stojíme tady před vámi s otázkou:
+
+Víte, že 60% bio potravin vypěstovaných u nás se vyváží do zahraničí? Proč asi? Prostě je hrozně drahá.
+A přitom každý z nás by raději kupoval zdravější, chutnější a chemicky neošetřené potraviny od lokálních farmářů.
+
+A my to chceme změnit.
+
+Naší vízí je dostat na trh více bio zeleniny za nižší cenu tím, že umožníme ekofarmám pěstovat zeleninu ve větším množství a s nižšími náklady.
+
+Tím nastartujeme větší poptávku a doženeme ostatní státy EU i ve spotřebě a zároveň uděláme i něco dobrého pro naši zem (doslova), protože se bude pěstovat více zeleniny bez použití chemie a tím ochráníme půdu a spodní vody.
+
+To jak to vlastně uděláme a jaké velké změny nás čekají v zemědělství, tak o tom bude naše následující prezentace.
+Děkuji.
+
+----------
 
 
-Víte že 60% bio potravin vypěstovaných u nás se vyváží do zahraničí?
 
-Proč ale nekupujeme více bio potravin?
-Jsou totiž velmi drahé resp. 
-
-zelenina pěstována konvenčním způsobem je levnější díky: pěstování na větší výměře, díky vyšší mechanizaci a používáním chemických postřiků a hnojiv. 
-
-
-co znamena nez bio kedlubna vytoste
-
-No a my tento stav chceme zmenit (proč)
+- vybudovat v Česku úplně nový trh 
 
 Jak dosáhnout výhod konvečního zemědělství v rámci ekologického pěstování? 
 
-Jak? To se dozvíte v naší následující prezentaci
 
 
 
-jak to udelame, ukazeme v prezentaci
-vubc neukazat ze delame stroj
-mit v ruce zeleninu
 
 
-
-tim ze bude mozne dostat vice bio zeleniny na ceský trh za lepsi cenu, vzroste poptávka a tím pádem uděláme i něco dobrého pro naši zem (doslova), bude se používat méně chemie
 
 
 
