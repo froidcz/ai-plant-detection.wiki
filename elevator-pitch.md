@@ -1,7 +1,46 @@
 (mit v ruce zeleninu)
-Dobrý den, já se jmenuji MU a to je můj společník JU a spolu vlastníme firmu s názvem Ullmanna, to aby každý věděl čí je to firma.
-Rád bych se s vámi podělil o svoji životní zkušenost.
+Dobrý den, já se jmenuji MU a to je můj společník JU a spolu vlastníme firmu s názvem Ullmanna a chceme podnikat v oblasti výroby chytrých zemědělských strojů (přeformulovat) 
+
+
+Víte, že 60% bio potravin vypěstovaných u nás se vyváží do zahraničí? Proč asi? Prostě je hrozně drahá.
+A přitom každý z nás by raději kupoval zdravější, chutnější a chemicky neošetřené potraviny od lokálních farmářů.
+
+
+Co je za problém
+- dneska ekofarma potřebuje hodně lidské práce, protože nemůžou používat chemické postřiky a umělá hnojiva. Pletí
+- lidí v zemědělství je málo, málo peněz, hodně práce,
+- sézonnost prací, stroj je potřeba cca 4 týdny v roce
+
+A to my chceme změnit. A jak?
+
+Naší vízí je umožnit ekofarmám díky chytré mechanizaci pěstovat zeleninu ve větším množství, zefektivnit náklady a tím pádem snížit koncovou cenu pro spotřebitele.
+
+Tím nastartujeme větší poptávku
+ a doženeme ostatní státy EU i ve spotřebě a zároveň uděláme i něco dobrého pro naši zem (doslova), protože se bude pěstovat více zeleniny bez použití chemie a tím ochráníme půdu a spodní vody.
+
+
+dát na závěr prezentace
+
+
 Pokud se pro něco opravdu nadchnete, tak uspějete.
+
+Do prezentace - nějvětší nepřítel je plevel
+Veděli jste, že když pěstujete něco tak je třeba aplikovat až XX postřiků 
+slide s postřiky
+
+
+WOrkflow - poorám povláčím, zaseju, ....graficky = činnosti, čas, stav rostliny
+tohle mi řešíme, to nás zajímá, 
+představte si, že máte pole a pěstujete něco...
+z pár hektarů na desítky hektarů
+
+umožní ekofarmářům začít pěstovat, teď na to nemají lidi
+
+tabulka kdo pěstuje... srovnání s rakouskem?
+odhad trhu chytrych zemedelaskych stroju = trend
+
+
+naše unikátnost
 
 Pár příkladů:
 Potřeboval jsem rychle získat vízum do SA, a že prý nemám šanci, že to trvá tak půl roku, no já ho získal do týdne a myslím, že si mne tam ještě pořád pamatují.
@@ -10,36 +49,34 @@ Vyhrál jsem spolu s izraelským partnerem zakázku na IT projekt pro Izraelskou
 
 Podařilo se mi přesvědčit švýcarskou IT firmu a vybudovat její pobočku tady v Ostravě. Poslal jsem email CEO, po pár emailech jsem se sešli ve Vidni a pak jsem si udělal výlet do Zurichu a dohodli jsme se.
 
-(
-Někdy koncem minulého roku jsme s tchánem na oslavě narozenin řešili takový technický problém a mi to najednou v hlavě nějak seplo, začalo mi to dávat smysl a viděl jsem v tom velký potenciál. Je prostě úžasné se pro něco nadchnout! Alkohol v tom určitě nehrál žádnou roli ;) 
-)
-
 Když jsem konzultoval naši vizi na konci dubna v Centru podpory inovací, tak mi řekli, že i když je málo času, že ať zkusíme startup voucher, že ten projekt má velkou šanci. (O dva týdny později ve středu se objevil nový zápis o naší společnosti v obchodním rejstříku, rychle jsme si založili účet u banky a ve čtvrtek jsme poslali přihlášku.) A teď stojíme tady před vámi s řečnickou otázkou:
 
-Víte, že 60% bio potravin vypěstovaných u nás se vyváží do zahraničí? Proč asi? Prostě je hrozně drahá.
-A přitom každý z nás by raději kupoval zdravější, chutnější a chemicky neošetřené potraviny od lokálních farmářů.
 
-A to my chceme změnit.
 
-Naší vízí je umožnit ekofarmám pěstovat zeleninu ve větším množství, zefektivnit náklady a tím pádem snížit koncovou cenu pro spotřebitele.
 
-Tím nastartujeme větší poptávku a doženeme ostatní státy EU i ve spotřebě a zároveň uděláme i něco dobrého pro naši zem (doslova), protože se bude pěstovat více zeleniny bez použití chemie a tím ochráníme půdu a spodní vody.
+
 
 To, jak to vlastně uděláme a jaké velké změny nás čekají v zemědělství, tak o tom bude naše následující prezentace.
 Děkuji.
 
 ----------
 
-
+- EU REGULACE 
 
 - vybudovat v Česku úplně nový trh 
 
 Jak dosáhnout výhod konvečního zemědělství v rámci ekologického pěstování? 
 
 
+signal kdo odpovi
 
+backup slidy
 
+slide o bio zelenine, bio cukrova repa = proc?
 
+IT , AI, 
+
+slajdi = grafy 
 
 
 
